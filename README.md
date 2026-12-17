@@ -1,5 +1,36 @@
 # ZH-CN
-这个仓库是为了HotCity游戏的Beta版本所用的，目前处于闲置状态，正在使用的是HotCityAlpha仓库，请移步至[HotCityAlpha仓库](https://github.com/Mogm-Dev/HotCityAlpha)进行查看
+## 欢迎来到回合制国家战争游戏————《HotCity》的世界！
 
+在这里，你现在仅可以和线下的朋友一起游玩本游戏*。
+
+游玩的过程中你可以……
+ - 购买各种东西
+ - 发起战争^
+ - 投资虚拟货币
+ - 还有更多功能！#
+
+**欢迎下载体验！**
+
+**目前不支持局域网联机，但是未来会支持*
+
+*^开发中*
+
+*#部分功能开发中*
 # EN-US
-This repository is intended for the Beta version of the HotCity game and is currently inactive. The repository in use is HotCityAlpha. Please visit the [HotCityAlpha repository](https://github.com/Mogm-Dev/HotCityAlpha) to view it.
+## Welcome to the world of *HotCity*—a turn-based nation-at-war game!
+
+For now, this game can only be played with friends who are in the same physical location (offline).*
+
+As you play, you can…
+- Purchase a variety of items
+- Wage war^
+- Invest in virtual currency
+- And much more!#
+
+**Download and start playing today!**
+
+**Local network (LAN) multiplayer is not currently supported, but it will be added in the future.*
+
+*^Under development*
+
+*#Some features are still under development*
