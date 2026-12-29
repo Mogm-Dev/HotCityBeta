@@ -1,11 +1,11 @@
 # ZH-CN
 ## 欢迎来到回合制国家战争游戏————《HotCity》的世界！
 
-在这里，你现在仅可以和线下的朋友一起游玩本游戏*。
+在这里，你现在可以和线下的朋友一起攻城略地、成为世界霸主*！
 
 游玩的过程中你可以……
  - 购买各种东西
- - 发起战争^
+ - 发起战争
  - 投资虚拟货币
  - 还有更多功能！#
 
@@ -13,24 +13,20 @@
 
 **目前不支持局域网联机，但是未来会支持*
 
-*^开发中*
-
 *#部分功能开发中*
 # EN-US
-## Welcome to the world of *HotCity*—a turn-based nation-at-war game!
+## Welcome to the turn-based national war game — the world of "HotCity"!
 
-For now, this game can only be played with friends who are in the same physical location (offline).*
+Here, you can now storm castles and become the world ruler with your friends offline!
 
-As you play, you can…
-- Purchase a variety of items
-- Wage war^
+During gameplay, you can...
+- Buy all sorts of items
+- Start wars
 - Invest in virtual currency
-- And much more!#
+- And many more features!
 
-**Download and start playing today!**
+**Welcome to download and experience it!**
 
-**Local network (LAN) multiplayer is not currently supported, but it will be added in the future.*
-
-*^Under development*
+**Currently, LAN multiplayer is not supported, but it will be in the future**
 
 *#Some features are still under development*
